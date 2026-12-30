@@ -75,7 +75,9 @@ A structured three-month practical roadmap covering DevOps, Cloud Security, DevS
 
 ## Repository Structure
 
-| Folder | Description | Status |
+## Repository Structure
+
+| **Folder / File** | **Description** | **Status** |
 |---|---|---|
 | `01-linux-security` | Linux administration, hardening, troubleshooting, CIS checks | In Progress |
 | `02-networking` | DNS, TCP, TLS, network troubleshooting, port analysis | In Progress |
@@ -86,17 +88,20 @@ A structured three-month practical roadmap covering DevOps, Cloud Security, DevS
 | `07-terraform-ansible` | Infrastructure as Code and configuration automation | Planned |
 | `08-devsecops` | SAST, DAST, SCA and security automation | Planned |
 | `09-monitoring-sre` | Monitoring, observability, SLOs and RCA | Planned |
-
----
+| `docs/` | Git, GitHub workflow and technical documentation | In Progress |
+| `Network_lab-notes.md` | Day 2 networking practical lab notes | Completed |
+| `git-workflow.md` | Day 3 Git and GitHub workflow notes | Completed |
 
 ## Hands-on Labs & Projects
 
 ### Day 1 – Linux Security
+
 - Linux administration and security fundamentals.
 - System troubleshooting and security checks.
 - Practical command-line exercises.
 
 ### Day 2 – Networking Fundamentals
+
 - IP addressing and routing.
 - DNS resolution and troubleshooting.
 - TCP connectivity testing.
@@ -105,9 +110,22 @@ A structured three-month practical roadmap covering DevOps, Cloud Security, DevS
 - Packet inspection using `tcpdump`.
 - Ubuntu vs RHEL networking and firewall differences.
 
+### Day 3 – Git & GitHub Workflow
+
+- Git installation and initial configuration.
+- Repository initialization and cloning.
+- Daily Git workflow: status, add, commit and push.
+- Branch creation and management.
+- Pull Requests and merging strategies.
+- Merge conflict identification and resolution.
+- Git security and `.gitignore` best practices.
+- Secret scanning and DevSecOps practices.
+
 More labs and engineering projects will be added as the roadmap progresses.
 
+
 ---
+
 
 ## Related GitHub Projects
 
