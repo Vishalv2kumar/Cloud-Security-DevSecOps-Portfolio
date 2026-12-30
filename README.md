@@ -18,9 +18,9 @@ Hands-on labs and demos: **Azure**, **DevOps**, **DevSecOps**, **Infrastructure 
 
 | Folder | Topic |
 |--------|--------|
-| [day-01-linux-advanced-security](day-01-linux-advanced-security/) | **Day 1** Word notes + lab |
+| [day-01-linux-advanced-security](day-01-linux-advanced-security/) | Word notes + lab |
 | [01-linux-security](01-linux-security/) | Linux admin, troubleshooting, CIS-oriented checks |
-| [02-networking](02-networking/) | Day 2 – DNS, TCP, TLS, `ss`, Ubuntu vs RHEL firewall |
+| [02-networking](02-networking/) | DNS, TCP, TLS, `ss`, Ubuntu vs RHEL firewall |
 | 03-automation | Shell, Python, YAML (planned) |
 | 04-azure | Azure fundamentals & security (planned) |
 | 05-azure-devops-cicd | Pipelines (planned) |
