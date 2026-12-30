@@ -12,7 +12,22 @@ My focus is on building secure, automated, scalable, and reliable infrastructure
 
 ---
 
+
 ## Professional Focus
+
+| Folder | Topic |
+|--------|--------|
+| [day-01-linux-advanced-security](day-01-linux-advanced-security/) | Word notes + lab |
+| [01-linux-security](01-linux-security/) | Linux admin, troubleshooting, CIS-oriented checks |
+| [02-networking](02-networking/) | DNS, TCP, TLS, `ss`, Ubuntu vs RHEL firewall |
+| 03-automation | Shell, Python, YAML (planned) |
+| 04-azure | Azure fundamentals & security (planned) |
+| 05-azure-devops-cicd | Pipelines (planned) |
+| 06-docker-kubernetes | Containers & AKS (planned) |
+| 07-terraform-ansible | IaC (links to [terraform-modules](https://github.com/Vishalv2kumar/terraform-modules)) |
+| 08-devsecops | Scanning pipelines (planned) |
+| 09-monitoring-sre | Observability & incidents (planned) |
+
 
 - **Infrastructure Security:** Linux/RHEL hardening, vulnerability management, security remediation, and compliance.
 - **Cloud Security:** Microsoft Azure, Entra ID, RBAC, networking, identity, and infrastructure security.
@@ -42,6 +57,7 @@ My focus is on building secure, automated, scalable, and reliable infrastructure
 
 ## 12-Week Hands-on Engineering Roadmap
 
+<<<<<<< HEAD
 A structured three-month practical roadmap covering DevOps, Cloud Security, DevSecOps, and SRE.
 
 | Month | Focus Areas | Key Technologies |
@@ -147,3 +163,6 @@ No employer intellectual property, confidential information, credentials, or cus
 **Assess. Secure. Automate. Monitor. Improve.**
 
 *Continuous learning. Practical engineering. Secure by design.*
+=======
+**Vishal Kumar** – Infrastructure Security, RHEL, vulnerability management, Ansible, Azure (AZ-500).
+>>>>>>> origin/main
